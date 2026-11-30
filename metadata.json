@@ -1,0 +1,6 @@
+{
+  "name": "APEX MOTO 3D — Extreme Stunt Bike",
+  "description": "Realistic 3D stunt motorcycle racing and freestyle game featuring 16 detailed bikes, custom riders, upgrades, ramps, loops, and multi-biome stunt tracks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
